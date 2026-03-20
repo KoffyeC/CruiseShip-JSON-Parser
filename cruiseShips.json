@@ -1,0 +1,191 @@
+[
+	{"shipName":"Carnival Celebration","gross_tonnage":183521,"max_passengers":6465},
+
+	{"shipName":"Mardi Gras","gross_tonnage":180800,"max_passengers":6631},
+
+	{"shipName":"Carnival Jubilee","gross_tonnage":183521,"max_passengers":6631},
+
+	{"shipName":"Carnival Panorama","gross_tonnage":133500,"max_passengers":5146},
+
+	{"shipName":"Carnival Horizon","gross_tonnage":133500,"max_passengers":5101},
+
+	{"shipName":"Carnival Vista","gross_tonnage":133500,"max_passengers":4977},
+
+	{"shipName":"Carnival Breeze","gross_tonnage":128000,"max_passengers":4724},
+
+	{"shipName":"Carnival Magic","gross_tonnage":128000,"max_passengers":4724},
+
+	{"shipName":"Carnival Dream","gross_tonnage":128000,"max_passengers":4631},
+
+	{"shipName":"Carnival Splendor","gross_tonnage":113300,"max_passengers":3714},
+
+	{"shipName":"Carnival Freedom","gross_tonnage":110000,"max_passengers":3754},
+
+	{"shipName":"Carnival Liberty","gross_tonnage":110000,"max_passengers":3756},
+
+	{"shipName":"Carnival Valor","gross_tonnage":110000,"max_passengers":3756},
+
+	{"shipName":"Carnival Glory","gross_tonnage":110000,"max_passengers":3756},
+
+	{"shipName":"Carnival Conquest","gross_tonnage":110000,"max_passengers":3756},
+
+	{"shipName":"Carnival Miracle","gross_tonnage":88500,"max_passengers":2680},
+
+	{"shipName":"Carnival Legend","gross_tonnage":88500,"max_passengers":2680},
+
+	{"shipName":"Carnival Pride","gross_tonnage":88500,"max_passengers":2680},
+
+	{"shipName":"Carnival Spirit","gross_tonnage":88500,"max_passengers":2680},
+
+	{"shipName":"Carnival Radiance","gross_tonnage":101509,"max_passengers":3873},
+
+	{"shipName":"Carnival Sunrise","gross_tonnage":101509,"max_passengers":3873},
+
+	{"shipName":"Carnival Sunshine","gross_tonnage":102853,"max_passengers":3758},
+
+	{"shipName":"Carnival Luminosa","gross_tonnage":92720,"max_passengers":2826},
+
+	{"shipName":"Carnival Elation","gross_tonnage":71909,"max_passengers":2697},
+
+	{"shipName":"Carnival Paradise","gross_tonnage":71909,"max_passengers":2697},
+
+	{"shipName":"Discovery Princess","gross_tonnage":145000,"max_passengers":4610},
+
+	{"shipName":"Enchanted Princess","gross_tonnage":145000,"max_passengers":4610},
+
+	{"shipName":"Sky Princess","gross_tonnage":145000,"max_passengers":4610},
+
+	{"shipName":"Majestic Princess","gross_tonnage":143700,"max_passengers":4250},
+
+	{"shipName":"Regal Princess","gross_tonnage":142229,"max_passengers":4272},
+
+	{"shipName":"Royal Princess","gross_tonnage":142229,"max_passengers":4272},
+
+	{"shipName":"Caribbean Princess","gross_tonnage":112894,"max_passengers":3622},
+
+	{"shipName":"Crown Princess","gross_tonnage":113561,"max_passengers":3674},
+
+	{"shipName":"Emerald Princess","gross_tonnage":113561,"max_passengers":3674},
+
+	{"shipName":"Ruby Princess","gross_tonnage":113561,"max_passengers":3674},
+
+	{"shipName":"Grand Princess","gross_tonnage":107517,"max_passengers":3100},
+
+	{"shipName":"Diamond Princess","gross_tonnage":115875,"max_passengers":3286},
+
+	{"shipName":"Sapphire Princess","gross_tonnage":115875,"max_passengers":3286},
+
+	{"shipName":"Island Princess","gross_tonnage":92822,"max_passengers":2650},
+
+	{"shipName":"Coral Princess","gross_tonnage":91627,"max_passengers":2400},
+
+	{"shipName":"Sun Princess","gross_tonnage":175500,"max_passengers":4300},
+
+	{"shipName":"Rotterdam","gross_tonnage":99863,"max_passengers":2668},
+
+	{"shipName":"Nieuw Statendam","gross_tonnage":99863,"max_passengers":2666},
+
+	{"shipName":"Koningsdam","gross_tonnage":99836,"max_passengers":2650},
+
+	{"shipName":"Nieuw Amsterdam","gross_tonnage":86700,"max_passengers":2106},
+
+	{"shipName":"Eurodam","gross_tonnage":86273,"max_passengers":2104},
+
+	{"shipName":"Noordam","gross_tonnage":82318,"max_passengers":1924},
+
+	{"shipName":"Westerdam","gross_tonnage":82305,"max_passengers":1916},
+
+	{"shipName":"Oosterdam","gross_tonnage":82305,"max_passengers":1916},
+
+	{"shipName":"Zuiderdam","gross_tonnage":82305,"max_passengers":1916},
+
+	{"shipName":"Volendam","gross_tonnage":61214,"max_passengers":1432},
+
+	{"shipName":"Zaandam","gross_tonnage":61396,"max_passengers":1432},
+
+	{"shipName":"Costa Toscana","gross_tonnage":186364,"max_passengers":6730},
+
+	{"shipName":"Costa Smeralda","gross_tonnage":186364,"max_passengers":6554},
+
+	{"shipName":"Costa Firenze","gross_tonnage":135225,"max_passengers":5260},
+
+	{"shipName":"Costa Venezia","gross_tonnage":135225,"max_passengers":5260},
+
+	{"shipName":"Costa Diadema","gross_tonnage":132500,"max_passengers":4947},
+
+	{"shipName":"Costa Fascinosa","gross_tonnage":114500,"max_passengers":3800},
+
+	{"shipName":"Costa Favolosa","gross_tonnage":114500,"max_passengers":3800},
+
+	{"shipName":"Costa Deliziosa","gross_tonnage":92600,"max_passengers":2826},
+
+	{"shipName":"Costa Pacifica","gross_tonnage":114500,"max_passengers":3780},
+
+	{"shipName":"Costa Serena","gross_tonnage":114500,"max_passengers":3780},
+
+	{"shipName":"Costa Fortuna","gross_tonnage":102587,"max_passengers":3470},
+
+	{"shipName":"AIDAcosma","gross_tonnage":183900,"max_passengers":6654},
+
+	{"shipName":"AIDAnova","gross_tonnage":183900,"max_passengers":6654},
+
+	{"shipName":"AIDAperla","gross_tonnage":125572,"max_passengers":3286},
+
+	{"shipName":"AIDAprima","gross_tonnage":125572,"max_passengers":3286},
+
+	{"shipName":"AIDAmar","gross_tonnage":71304,"max_passengers":2686},
+
+	{"shipName":"AIDAstella","gross_tonnage":71304,"max_passengers":2700},
+
+	{"shipName":"AIDAsol","gross_tonnage":71304,"max_passengers":2686},
+
+	{"shipName":"AIDAblu","gross_tonnage":71304,"max_passengers":2500},
+
+	{"shipName":"AIDAluna","gross_tonnage":69203,"max_passengers":2500},
+
+	{"shipName":"AIDAbella","gross_tonnage":69203,"max_passengers":2500},
+
+	{"shipName":"AIDAdiva","gross_tonnage":69203,"max_passengers":2500},
+
+	{"shipName":"Iona","gross_tonnage":184089,"max_passengers":5200},
+
+	{"shipName":"Arvia","gross_tonnage":184700,"max_passengers":5200},
+
+	{"shipName":"Britannia","gross_tonnage":143730,"max_passengers":4324},
+
+	{"shipName":"Azura","gross_tonnage":115055,"max_passengers":3597},
+
+	{"shipName":"Ventura","gross_tonnage":116017,"max_passengers":3574},
+
+	{"shipName":"Arcadia","gross_tonnage":84342,"max_passengers":2388},
+
+	{"shipName":"Aurora","gross_tonnage":76152,"max_passengers":1950},
+
+	{"shipName":"Pacific Adventure","gross_tonnage":108865,"max_passengers":3100},
+
+	{"shipName":"Pacific Encounter","gross_tonnage":108865,"max_passengers":3000},
+
+	{"shipName":"Pacific Explorer","gross_tonnage":77441,"max_passengers":1998},
+
+	{"shipName":"Queen Mary 2","gross_tonnage":149215,"max_passengers":2691},
+
+	{"shipName":"Queen Victoria","gross_tonnage":90049,"max_passengers":2081},
+
+	{"shipName":"Queen Elizabeth","gross_tonnage":90901,"max_passengers":2081},
+
+	{"shipName":"Queen Anne","gross_tonnage":113300,"max_passengers":2996},
+
+	{"shipName":"Seabourn Venture","gross_tonnage":23000,"max_passengers":264},
+
+	{"shipName":"Seabourn Pursuit","gross_tonnage":23000,"max_passengers":264},
+
+	{"shipName":"Seabourn Encore","gross_tonnage":40350,"max_passengers":600},
+
+	{"shipName":"Seabourn Ovation","gross_tonnage":40350,"max_passengers":600},
+
+	{"shipName":"Seabourn Odyssey","gross_tonnage":32346,"max_passengers":458},
+
+	{"shipName":"Seabourn Sojourn","gross_tonnage":32346,"max_passengers":458},
+
+	{"shipName":"Seabourn Quest","gross_tonnage":32346,"max_passengers":458}
+]
